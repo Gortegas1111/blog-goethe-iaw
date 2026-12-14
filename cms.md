@@ -1,3 +1,7 @@
+---
+layout: default
+title: "Sistemas de Gestión de Contenidos (CMS)"
+---
 # ¿Qué es un CMS?
 
 Un sistema de gestión de contenidos  (CMS) es un software que ayuda a los usuarios a
