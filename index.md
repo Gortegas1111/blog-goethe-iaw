@@ -1,3 +1,8 @@
+---
+layout: default
+title: Inicio
+---
+
 # Bienvenido a mi blog técnico
 
 ¡Hola! Soy Goethe Antonio Ortega Simbaña.
@@ -15,7 +20,9 @@ Implantación de Aplicaciones Web.
 
 En este apartado explico qué son los CMS,
 sus características y sus aplicaciones.
+
 {{ '/cms.html' | relative_url }}
+
 ### 2. Generadores de Sitios Estáticos (SSG)
 
 En este apartado explico cómo funcionan
