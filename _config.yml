@@ -1,0 +1,10 @@
+title: Blog Técnico de Goethe
+description: Blog de Implantación de Aplicaciones Web - ASIR
+author: Goethe Antonio Ortega Simbaña
+
+theme: jekyll-theme-cayman
+
+url: ""
+baseurl: "/blog-goethe-iaw"
+
+markdown: kramdown
