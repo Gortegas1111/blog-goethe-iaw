@@ -15,12 +15,10 @@ Implantación de Aplicaciones Web.
 
 En este apartado explico qué son los CMS,
 sus características y sus aplicaciones.
-
-./cms.html
-
+{{ '/cms.html' | relative_url }}
 ### 2. Generadores de Sitios Estáticos (SSG)
 
 En este apartado explico cómo funcionan
 los generadores de sitios estáticos.
 
-./ssg.html
+{{ '/ssg.html' | relative_url }}
