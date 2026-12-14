@@ -1,3 +1,7 @@
+---
+layout: default
+title: "Generadores de Sitios Estáticos (SSG)"
+---
 # ¿Qué es un SSG?
 
 Un generador de sitios estáticos (SSG) es una herramienta que genera un sitio web HTML a traves de archivos de texto plano y plantillas de diseño
